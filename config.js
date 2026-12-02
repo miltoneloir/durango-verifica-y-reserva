@@ -27,7 +27,7 @@ window.DVR_CONFIG = {
   // Mientras esté vacío, el chat muestra que el backend aún no está
   // conectado (sin ofrecer WhatsApp: el número propio está pendiente
   // de asignar; nunca finge responder).
-  CHAT_API_URL: "",
+  CHAT_API_URL: "https://n8n-production-7d085ab6.up.railway.app/webhook/dvr-chat-web",
 
   // Índice de fichas verificadas (JSON generado a partir de data/fichas/
   // al desplegar). Si no existe, la sección de fichas muestra huecos
