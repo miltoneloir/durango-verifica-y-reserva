@@ -1,0 +1,352 @@
+{
+  "generado_el": "2026-11-27",
+  "total": 10,
+  "confirmadas": 0,
+  "pendientes_prestador": 10,
+  "sin_verificar": 0,
+  "nota": "Catálogo de experiencias de Durango Verifica y Reserva. Solo las de estado 'confirmado' se pueden vender; las de 'pendiente_prestador' paran con un mensaje honesto y nunca avanzan al pago. Los campos null (anticipo, enlace_pago) significan 'se acuerda con el prestador', no cero ni gratis.",
+  "experiencias": [
+    {
+      "anticipo_mxn": 33,
+      "cupo_max": null,
+      "cupo_min": 2,
+      "descripcion": "Visita de ciudad en tranvía por el Centro Histórico de Durango: Plaza IV Centenario, Palacio de Gobierno, casa natal de Dolores del Río, Templo de San Agustín, Teatro Ricardo Castro, Catedral Basílica Menor, Palacio Municipal, Arzobispado, Conjunto Franciscano, Casa del Conde de Valle de Suchil, Plazuela Baca Ortiz, Paseo de las Alamedas, Barrio de Analco y parque Guadiana, entre otros.",
+      "duracion_horas": null,
+      "enlace_pago": null,
+      "estado": "pendiente_prestador",
+      "fecha_verificacion": "2026-11-28",
+      "fuente": "https://www.almatours.mx/tour/centro-historico-de-durango/dgo1801174/",
+      "horarios_salida": [
+        "11:30"
+      ],
+      "id": "centro-historico-tranvia-alma-tours",
+      "incluye": [
+        "Tranvía",
+        "Guía"
+      ],
+      "metodo_verificacion": "web_oficial",
+      "no_incluye": [],
+      "nombre": "Centro Histórico de Durango en tranvía",
+      "notas": "Salidas diarias a las 11:30. Duración no publicada por el prestador. Anticipo: el prestador publica que se puede realizar un depósito del 30% del importe total; 30% de $110 = $33 MXN. La página muestra una promoción de Black Friday (15% de descuento viajando a partir de marzo 2027) que no se aplica al precio base registrado. Nota del prestador: los lunes no abren los museos; llevar identificación oficial.",
+      "precio_mxn": 110,
+      "prestador": "Alma Tours",
+      "prestador_contacto": "+52 (55) 5925-3880",
+      "punto_encuentro": "Plaza de Armas, Durango",
+      "zona": "capital"
+    },
+    {
+      "anticipo_mxn": null,
+      "cupo_max": null,
+      "cupo_min": 2,
+      "descripcion": "Recorrido nocturno para toda la familia por edificios y callejuelas del Durango antiguo, con historias, leyendas y mitos populares: Teatro Victoria, Colegio Jesuita, calle y plaza de los Ahorcados, Alamedas, camino real y la leyenda de la Monja.",
+      "duracion_horas": 2,
+      "enlace_pago": null,
+      "estado": "pendiente_prestador",
+      "fecha_verificacion": "2026-11-28",
+      "fuente": "https://mqtecnologias.com/coyotetours/tours/pdf/5nocturnal.pdf",
+      "horarios_salida": [
+        "20:00"
+      ],
+      "id": "nocturnal-fantastico-coyote",
+      "idiomas": [
+        "español",
+        "inglés"
+      ],
+      "incluye": [
+        "Guía bilingüe (español-inglés)",
+        "Transporte desde el hotel",
+        "Botella de agua",
+        "Covers de visitas",
+        "Seguro de pasajero"
+      ],
+      "metodo_verificacion": "web_oficial",
+      "no_incluye": [
+        "Cualquier concepto no mencionado como incluido"
+      ],
+      "nombre": "Nocturnal Fantástico: leyendas del Durango antiguo",
+      "notas": "Disponible diario todo el año según el catálogo del prestador. Precio de menores de 5 a 12 años: $250. Hora límite de confirmación: 19:00.",
+      "precio_mxn": 500,
+      "prestador": "Coyote Tours VIP",
+      "prestador_contacto": "(618) 168 9923",
+      "punto_encuentro": "Plaza de Armas (Zócalo), Durango",
+      "zona": "capital"
+    },
+    {
+      "anticipo_mxn": null,
+      "cupo_max": null,
+      "cupo_min": 6,
+      "descripcion": "Tour de un día a Mapimí, Pueblo Mágico: Templo de Santiago Apóstol, Casa de Miguel Hidalgo, Museo Municipal Benito Juárez, Puente Colgante de Ojuela y tour por la Mina de Ojuela.",
+      "duracion_horas": 10,
+      "enlace_pago": null,
+      "estado": "pendiente_prestador",
+      "fecha_verificacion": "2026-11-28",
+      "fuente": "https://mqtecnologias.com/coyotetours/tours/pdf/6puenteojuelamapimi.pdf",
+      "horarios_salida": [
+        "06:00"
+      ],
+      "id": "mapimi-ojuela-coyote",
+      "idiomas": [
+        "español",
+        "inglés"
+      ],
+      "incluye": [
+        "Guía bilingüe (español-inglés)",
+        "Transporte desde el hotel",
+        "Botella de agua",
+        "Covers de visitas",
+        "Seguro de pasajero"
+      ],
+      "metodo_verificacion": "web_oficial",
+      "no_incluye": [
+        "Cualquier concepto no mencionado como incluido"
+      ],
+      "nombre": "Mapimí y Puente de Ojuela en un día",
+      "notas": "Discrepancia dentro del mismo catálogo del prestador: la versión en español publica $1,740 por persona (menores de 5 a 12 años: $900) y la versión en inglés $1,450 (menores: $750). Se usa el precio en español. Hora límite de confirmación: 19:00 del día anterior. Itinerario publicado: 6:00 salida, 9:00 desayuno en Mapimí, 10:00 Museo Casa Benito Juárez y centro histórico, 13:30 Puente y mina de Ojuela, 16:00 lunch en Ojuela, 17:00 fin en Durango. Desayuno y lunch aparecen en el itinerario pero no en la lista de incluidos; no se registran como incluidos.",
+      "precio_mxn": 1740,
+      "prestador": "Coyote Tours VIP",
+      "prestador_contacto": "(618) 168 9923",
+      "punto_encuentro": "Recogida en el hotel (transporte desde el hotel, Durango)",
+      "zona": "mapimi"
+    },
+    {
+      "anticipo_mxn": null,
+      "cupo_max": null,
+      "cupo_min": null,
+      "descripcion": "Viaje grupal de ida y vuelta el mismo día desde Durango a Mapimí: Grutas del Rosario y Puente de Ojuela, con visita al Pueblo Mágico de Mapimí.",
+      "duracion_horas": null,
+      "enlace_pago": null,
+      "estado": "pendiente_prestador",
+      "fecha_verificacion": "2026-11-28",
+      "fuente": "https://www.facebook.com/viajerosdgo/posts/pfbid0BGBt3moyvoaY6NWKfPK8WGhFBPjgPvByAHA5AHSccYpADTXhKuZrex3c11ZHQgtHl",
+      "horarios_salida": [
+        "07:00"
+      ],
+      "id": "mapimi-grutas-ojuela-viajeros-dgo",
+      "incluye": [
+        "Visita a las Grutas del Rosario",
+        "Visita al Puente de Ojuela"
+      ],
+      "metodo_verificacion": "red_social_oficial",
+      "no_incluye": [],
+      "nombre": "Mapimí: Grutas del Rosario y Puente de Ojuela",
+      "notas": "Precio 'desde $1,199' publicado en el Facebook oficial de Viajeros DGO (post del 26 jun 2026, viaje del 12 jul 2026). Salida 7:00 desde sus oficinas en Durango; viaje de ida y vuelta el mismo día; pago en efectivo o transferencia; niños desde los 3 años pagan precio completo. Duración total no publicada. Discrepancia: POSTA (ene 2025) reportó este mismo recorrido de Viajeros DGO en $1,050; se usa el precio vigente publicado por el prestador en su red oficial ($1,199). El prestador publica fechas por viaje en su Facebook; no hay evidencia de salidas diarias, por lo que la disponibilidad por fecha debe confirmarse con el prestador.",
+      "precio_mxn": 1199,
+      "prestador": "Viajeros DGO",
+      "prestador_contacto": null,
+      "punto_encuentro": "Oficinas de Viajeros DGO, Durango (la dirección no se publica en el post verificado)",
+      "zona": "mapimi"
+    },
+    {
+      "anticipo_mxn": null,
+      "cupo_max": 12,
+      "cupo_min": null,
+      "descripcion": "Tour desde Durango a las Grutas del Rosario, con guías locales certificados: formaciones de estalactitas y estalagmitas en la sierra cercana a Mapimí.",
+      "duracion_horas": 5,
+      "enlace_pago": null,
+      "estado": "pendiente_prestador",
+      "fecha_verificacion": "2026-11-28",
+      "fuente": "https://mexicoexpeditions.mx/tours/tour-a-las-grutas-del-rosario-en-durango",
+      "horarios_salida": [],
+      "id": "grutas-del-rosario-mexico-expeditions",
+      "idiomas": [
+        "español",
+        "inglés"
+      ],
+      "incluye": [
+        "Transporte con aire acondicionado",
+        "Guía certificado bilingüe",
+        "Seguro de viajero básico",
+        "Agua y snacks",
+        "Auricular de guía en grupos grandes"
+      ],
+      "metodo_verificacion": "web_oficial",
+      "no_incluye": [
+        "Alimentación no indicada",
+        "Propinas (sugeridas: $100-150 MXN por persona)",
+        "Entradas a sitios arqueológicos",
+        "Transporte al punto de encuentro"
+      ],
+      "nombre": "Tour a las Grutas del Rosario desde Durango",
+      "notas": "Precio verificado en el listado de experiencias de Durango del mismo sitio ($1,430 MXN, 5 horas); la ficha del tour no muestra el precio en su propio texto extraído. Grupo máximo de 12 personas. Horarios de salida no publicados. Mexico Expeditions se presenta como intermediario ('MXE es tu intermediario: el cliente trata directo con nosotros').",
+      "precio_mxn": 1430,
+      "prestador": "Mexico Expeditions",
+      "prestador_contacto": null,
+      "punto_encuentro": "Recogida en hotel o punto de encuentro (se confirma 24 h antes)",
+      "zona": "mapimi"
+    },
+    {
+      "anticipo_mxn": null,
+      "cupo_max": null,
+      "cupo_min": 4,
+      "descripcion": "Paquete de 2 días y 1 noche desde Durango: Mapimí (Museo Casa Juárez y centro histórico), Puente y Mina de Ojuela, y programa de actividades en el parque natural de la Zona del Silencio.",
+      "duracion_horas": null,
+      "enlace_pago": null,
+      "estado": "pendiente_prestador",
+      "fecha_verificacion": "2026-11-28",
+      "fuente": "https://mqtecnologias.com/coyotetours/tours/pdf/12ZonadelSilencio.pdf",
+      "horarios_salida": [
+        "05:00"
+      ],
+      "id": "zona-del-silencio-coyote",
+      "idiomas": [
+        "español",
+        "inglés"
+      ],
+      "incluye": [
+        "Transporte desde Durango ida y vuelta",
+        "Accesos en Mapimí y Ojuela",
+        "Guía general y de sitio",
+        "Alimentos en la Zona del Silencio",
+        "Hospedaje",
+        "Botellas de agua"
+      ],
+      "metodo_verificacion": "web_oficial",
+      "no_incluye": [
+        "Cualquier concepto no mencionado como incluido"
+      ],
+      "nombre": "Zona del Silencio, Mapimí y Ojuela (2 días, 1 noche)",
+      "notas": "Paquete de 2 días y 1 noche; la duración en horas no se registra porque el prestador vende el paquete por días. Discrepancia dentro del mismo catálogo del prestador para la variante de 3 días y 2 noches: versión en español $8,550 y versión en inglés $8,195 por persona. Hora de confirmación: 19:00 del día anterior a la fecha solicitada. Itinerario publicado día 1: 5:00 salida de Durango, 9:00 desayuno en Mapimí, 10:30 Museo Casa Juárez, 12:30 Puente y Mina de Ojuela, 16:00 llegada a la Zona del Silencio; día 2: actividades hasta las 13:00, regreso, 17:00 llegada a Durango.",
+      "precio_mxn": 6680,
+      "prestador": "Coyote Tours VIP",
+      "prestador_contacto": "(618) 168 9923",
+      "punto_encuentro": "Salida desde Durango (transporte desde Durango ida y vuelta)",
+      "zona": "mapimi"
+    },
+    {
+      "anticipo_mxn": null,
+      "cupo_max": null,
+      "cupo_min": null,
+      "descripcion": "Programa ecoturístico guiado de 2 días y 1 noche en la Zona del Silencio (Reserva de la Biosfera Mapimí): desierto, cielo nocturno, santuario Hikuri, antigua estación del ferrocarril, aguas termales El Ojo de la Cueva, temazcal y gastronomía local.",
+      "duracion_horas": null,
+      "enlace_pago": null,
+      "estado": "pendiente_prestador",
+      "fecha_verificacion": "2026-11-28",
+      "fuente": "https://www.facebook.com/complejoecoturisticozonadelsilencio/posts/pfbid02GGTzLJSNkAGLkNsSB5FgV3hxqaB9RAWQHHseAL8XjzqY4UiUitXjrh3AuV2XezE9l",
+      "horarios_salida": [],
+      "id": "zona-del-silencio-complejo-ecoturistico",
+      "incluye": [
+        "Hospedaje",
+        "Alimentos",
+        "Recorridos guiados",
+        "Temazcal",
+        "Observación de estrellas"
+      ],
+      "metodo_verificacion": "red_social_oficial",
+      "no_incluye": [],
+      "nombre": "Zona del Silencio: programa ecoturístico (2 días, 1 noche)",
+      "notas": "Precio de $3,800 MXN por persona para el paquete de 2 días y 1 noche, confirmado por el operador en sus respuestas en su Facebook oficial (post del 2 nov 2026). Paquete de 2 días y 1 noche; la duración en horas no se registra. El Siglo de Torreón (nov 2026) reporta $4,900 para el paquete de 3 días y 2 noches del mismo complejo: es un paquete distinto, no una contradicción; no se crea archivo separado para esa variante porque el precio llegó por prensa y no se verificó en fuente del prestador. Fechas publicadas para el programa (según El Siglo de Torreón): 20-22 nov, 27-29 nov, 9-11 dic y 11-13 dic 2026. El complejo está en el km 154 de la autopista Jiménez-Torreón, entre Ceballos (Durango) y Escalón (Chihuahua); el operador ofrece transporte redondo desde Chihuahua y pide a los demás llegar por su cuenta. Contacto de WhatsApp 614 130 7464 publicado por el operador en sus posts de Facebook.",
+      "precio_mxn": 3800,
+      "prestador": "Complejo Ecoturístico Zona del Silencio",
+      "prestador_contacto": "+526141307464",
+      "punto_encuentro": null,
+      "zona": "mapimi"
+    },
+    {
+      "anticipo_mxn": null,
+      "cupo_max": null,
+      "cupo_min": null,
+      "descripcion": "Recorrido guiado por Maestros Mezcaleros en la Vinata Cuero Viejo para conocer el proceso del mezcal 100% artesanal: cocimiento, molienda, fermentación y destilación.",
+      "duracion_horas": 1,
+      "enlace_pago": null,
+      "estado": "pendiente_prestador",
+      "fecha_verificacion": "2026-11-28",
+      "fuente": "https://www.cueroviejomezcal.com/recorridos",
+      "horarios_salida": [
+        "10:30",
+        "11:30",
+        "12:30",
+        "15:00",
+        "16:00",
+        "17:00"
+      ],
+      "id": "recorrido-vinata-cuero-viejo",
+      "incluye": [
+        "Recorrido guiado por Maestros Mezcaleros (cocimiento, molienda, fermentación y destilación)"
+      ],
+      "metodo_verificacion": "web_oficial",
+      "no_incluye": [],
+      "nombre": "Recorrido guiado en la Vinata Cuero Viejo",
+      "notas": "Horarios publicados solo para sábados y domingos; de lunes a viernes se recibe previa reservación y confirmación de horario. El recorrido es gratuito con un consumo mínimo de $100 en Paradero Campestre Nixtalpan; sin consumo en el Paradero, el costo es de $100 por persona (precio registrado). La vinata está a 35 minutos de la ciudad de Durango, antes de llegar a Nombre de Dios.",
+      "precio_mxn": 100,
+      "prestador": "Cuero Viejo Mezcal",
+      "prestador_contacto": "+526181569477",
+      "punto_encuentro": "Vinata Cuero Viejo, Nombre de Dios (a 35 minutos de Durango capital)",
+      "zona": "nombre-de-dios"
+    },
+    {
+      "anticipo_mxn": null,
+      "cupo_max": 12,
+      "cupo_min": null,
+      "descripcion": "Tour desde Durango a la cascada El Saltito, en Nombre de Dios: caída de agua de unos 20 metros entre cañón y sabinos antiguos, escenario del cine mundial.",
+      "duracion_horas": 6,
+      "enlace_pago": null,
+      "estado": "pendiente_prestador",
+      "fecha_verificacion": "2026-11-28",
+      "fuente": "https://mexicoexpeditions.mx/tours/tour-a-la-cascada-el-saltito-en-durango",
+      "horarios_salida": [],
+      "id": "cascada-el-saltito-mexico-expeditions",
+      "idiomas": [
+        "español",
+        "inglés"
+      ],
+      "incluye": [
+        "Transporte con aire acondicionado",
+        "Guía certificado bilingüe",
+        "Seguro de viajero básico",
+        "Agua y snacks",
+        "Auricular de guía en grupos grandes"
+      ],
+      "metodo_verificacion": "web_oficial",
+      "no_incluye": [
+        "Alimentación no indicada",
+        "Propinas (sugeridas: $100-150 MXN por persona)",
+        "Entradas a sitios arqueológicos",
+        "Transporte al punto de encuentro"
+      ],
+      "nombre": "Tour a la cascada El Saltito desde Durango",
+      "notas": "Precio verificado en el listado de experiencias de Durango del mismo sitio ($1,500 MXN, 6 horas); la ficha del tour no muestra el precio en su propio texto extraído. Grupo máximo de 12 personas. Horarios de salida no publicados. Mexico Expeditions se presenta como intermediario ('MXE es tu intermediario: el cliente trata directo con nosotros').",
+      "precio_mxn": 1500,
+      "prestador": "Mexico Expeditions",
+      "prestador_contacto": null,
+      "punto_encuentro": "Recogida en hotel o punto de encuentro (se confirma 24 h antes)",
+      "zona": "nombre-de-dios"
+    },
+    {
+      "anticipo_mxn": null,
+      "cupo_max": null,
+      "cupo_min": 2,
+      "descripcion": "Tour a Nombre de Dios: lago cráter y cascadas de El Saltito, manantial de Berros, La Constancia y su centro histórico, mezcalería del Malpaís, escenario natural de la película 'Hombre llamado caballo', centro histórico de Nombre de Dios y paraje El Cuevón.",
+      "duracion_horas": 6,
+      "enlace_pago": null,
+      "estado": "pendiente_prestador",
+      "fecha_verificacion": "2026-11-28",
+      "fuente": "https://mqtecnologias.com/coyotetours/tours/pdf/10Malpais.pdf",
+      "horarios_salida": [
+        "09:00"
+      ],
+      "id": "malpais-saltito-nombre-de-dios-coyote",
+      "idiomas": [
+        "español",
+        "inglés"
+      ],
+      "incluye": [
+        "Guía bilingüe (español-inglés)",
+        "Transporte desde el hotel",
+        "Botella de agua",
+        "Covers de visitas",
+        "Seguro de pasajero"
+      ],
+      "metodo_verificacion": "web_oficial",
+      "no_incluye": [
+        "Cualquier concepto no mencionado como incluido"
+      ],
+      "nombre": "Visitando el Malpaís: El Saltito, Berros y Nombre de Dios",
+      "notas": "Disponible diario todo el año según el catálogo del prestador. Precio de menores de 5 a 12 años: $420. Hora límite de confirmación: 19:00. Itinerario publicado: 9:00 inicio, 9:45 El Saltito, 10:15 manantial de Berros, 10:30 La Constancia, 11:30 mezcalería del Malpaís, 12:30 escenario de 'Hombre llamado caballo', 13:30 centro histórico de Nombre de Dios, 14:30 El Cuevón, 15:30 regreso a Durango.",
+      "precio_mxn": 760,
+      "prestador": "Coyote Tours VIP",
+      "prestador_contacto": "(618) 168 9923",
+      "punto_encuentro": "Recogida en el hotel (transporte desde el hotel, Durango)",
+      "zona": "nombre-de-dios"
+    }
+  ]
+}

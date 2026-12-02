@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Durango Verifica y Reserva — Guía de Durango por chat web</title>
+<meta name="description" content="Guía conversacional de Durango (capital, Mapimí y Nombre de Dios) por chat web (canal de WhatsApp previsto, sin número asignado). Datos verificados y fechados, itinerarios con plan B, pre-reserva con prestadores locales (en preparación) y botón SOS.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <p class="marca">Durango <strong>Verifica y Reserva</strong></p>
+    <nav>
+      <a href="#chat">Chat</a>
+      <a href="#itinerarios">Itinerarios</a>
+      <a href="#fichas">Lugares verificados</a>
+      <a href="#accesibilidad">Accesibilidad</a>
+      <a href="#sos">SOS</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <p class="kicker">Durango · Capital, Mapimí y Nombre de Dios</p>
+      <h1>La guía de Durango que <em>no inventa</em> y que te dejará <em>reservar</em>.</h1>
+      <p class="lede">Pregunta por este chat: qué está abierto, cuánto cuesta en pesos, cómo llego sin coche. Cada dato trae su fuente y su fecha de verificación. Y si te gusta un tour, podrás pre-reservarlo aquí mismo con el prestador local cuando el catálogo esté listo. WhatsApp es un canal previsto, sin número asignado (en suspenso).</p>
+      <div class="cta-row">
+        <a id="cta-whatsapp" class="btn btn-wa" href="#" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+        <a class="btn btn-sec" href="#chat">Probar el chat web</a>
+      </div>
+      <p class="aviso">Si un dato no está en nuestra base verificada, te lo decimos y lo
+      verificamos con el lugar. Nunca inventamos un horario ni un precio.</p>
+    </div>
+  </section>
+
+  <!-- CÓMO FUNCIONA -->
+  <section class="wrap" id="como">
+    <h2>Cómo funciona</h2>
+    <ol class="pasos">
+      <li><strong>Pregunta</strong> por texto (la foto se activa en los próximos días; la entrada por voz está pendiente de decidir): un lugar, un precio, un plan de medio día.</li>
+      <li><strong>Recibe solo datos verificados</strong>, cada uno con su fuente y su fecha de verificación.</li>
+      <li><strong>Reserva</strong> la experiencia con confirmación del prestador (en preparación: el catálogo y el pago en línea están pendientes).</li>
+      <li><strong>Si algo sale mal</strong>, el botón SOS te da el paso a paso y te ofrece derivarte a una persona cuando haya alguien de guardia.</li>
+    </ol>
+  </section>
+
+  <!-- CHAT WEB -->
+  <section class="wrap" id="chat">
+    <h2>Chat web</h2>
+    <p>La guía de Durango, aquí en la web. Sin registro, sin app. El canal de WhatsApp está en suspenso (sin número asignado).</p>
+    <div class="chat" id="chat-box">
+      <div class="chat-log" id="chat-log" aria-live="polite"></div>
+      <form class="chat-form" id="chat-form">
+        <label class="sr-only" for="chat-input">Escribe tu pregunta sobre Durango</label>
+        <input id="chat-input" type="text" autocomplete="off"
+               placeholder="Ej.: ¿cuánto cuesta el teleférico? ¿qué hago esta tarde sin coche?">
+        <button type="button" id="chat-foto-btn" title="Subir una foto de un lugar">Foto</button>
+        <button type="submit">Enviar</button>
+      </form>
+      <input type="file" id="chat-foto" accept="image/jpeg,image/jpg,image/png" capture="environment" hidden>
+      <p class="chat-estado" id="chat-foto-estado"></p>
+      <p class="chat-estado">Tu foto se procesa y se descarta: no se guarda.</p>
+      <p class="chat-estado" id="chat-estado"></p>
+    </div>
+  </section>
+
+  <!-- ITINERARIOS DE EJEMPLO -->
+  <section class="wrap" id="itinerarios">
+    <h2>Itinerarios de ejemplo</h2>
+    <p class="nota-ejemplo"><strong>Presupuestos de ejemplo — no verificados.</strong>
+    Estos itinerarios muestran cómo se ve un plan; los precios reales se
+    confirman con las fichas verificadas antes de publicar el plan
+    definitivo. Ninguna cifra de esta sección es un precio real.</p>
+
+    <article class="itinerario">
+      <h3>Medio día en el centro histórico (a pie)</h3>
+      <p>Catedral, Plaza de Armas, Paseo Constitución y Museo Francisco Villa.
+      Sin coche, todo a pie.</p>
+      <ul>
+        <li>Parada 1 — Catedral y Plaza de Armas. <span class="hueco">Horario y precio: pendiente de verificación.</span></li>
+        <li>Parada 2 — Paseo Constitución. <span class="hueco">Horario y precio: pendiente de verificación.</span></li>
+        <li>Parada 3 — Museo Francisco Villa. <span class="hueco">Horario y precio: pendiente de verificación.</span></li>
+      </ul>
+      <p><strong>Presupuesto de ejemplo (por persona): $300 MXN</strong> —
+      monto ilustrativo, no verificado; se confirmará con las fichas
+      verificadas (entradas + comida + transporte).</p>
+      <p><strong>Plan B:</strong> si llueve, museos del centro en vez de plaza.
+      <span class="hueco">Detalle del plan B: pendiente de verificación.</span></p>
+    </article>
+
+    <article class="itinerario">
+      <h3>Un día en Mapimí: Ojuela y grutas</h3>
+      <p>Puente de Ojuela, Grutas del Rosario y pueblo de Ojuela. Requiere
+      transporte; salida temprano.</p>
+      <ul>
+        <li>Parada 1 — Puente de Ojuela. <span class="hueco">Horario y precio: pendiente de verificación.</span></li>
+        <li>Parada 2 — Grutas del Rosario. <span class="hueco">Horario y precio: pendiente de verificación.</span></li>
+        <li>Parada 3 — Pueblo fantasma de Ojuela. <span class="hueco">Horario y precio: pendiente de verificación.</span></li>
+      </ul>
+      <p><strong>Presupuesto de ejemplo (por persona): $900 MXN</strong> —
+      monto ilustrativo, no verificado; se confirmará con las fichas
+      verificadas (transporte + entradas + comida).</p>
+      <p><strong>Plan B:</strong> si el camino está cerrado, día en Durango
+      capital (teleférico y Paseo del Viejo Oeste).
+      <span class="hueco">Detalle del plan B: pendiente de verificación.</span></p>
+    </article>
+
+    <article class="itinerario">
+      <h3>Medio día en Nombre de Dios: cascadas y mezcal</h3>
+      <p>Cascadas, aguas termales y ruta del mezcal. Ideal con guía local.</p>
+      <ul>
+        <li>Parada 1 — Cascadas. <span class="hueco">Horario y precio: pendiente de verificación.</span></li>
+        <li>Parada 2 — Aguas termales. <span class="hueco">Horario y precio: pendiente de verificación.</span></li>
+        <li>Parada 3 — Mezcal de Nombre de Dios. <span class="hueco">Horario y precio: pendiente de verificación.</span></li>
+      </ul>
+      <p><strong>Presupuesto de ejemplo (por persona): $700 MXN</strong> —
+      monto ilustrativo, no verificado; se confirmará con las fichas
+      verificadas (transporte + entradas + degustación).</p>
+      <p><strong>Plan B:</strong> si llueve, ruta del mezcal y centro del pueblo.
+      <span class="hueco">Detalle del plan B: pendiente de verificación.</span></p>
+    </article>
+  </section>
+
+  <!-- FICHAS -->
+  <section class="wrap" id="fichas">
+    <h2>Lugares verificados</h2>
+    <p>Cada ficha trae su fuente y su fecha de verificación. Lo que no está
+    verificado se muestra como hueco, no como dato.</p>
+    <div id="fichas-lista" class="fichas">
+      <!-- Se rellena desde FICHAS_URL (config.js). Si no hay fichas todavía,
+           app.js muestra las tarjetas de "pendiente de verificación". -->
+      <noscript><p>Activa JavaScript para ver las fichas verificadas.</p></noscript>
+    </div>
+  </section>
+
+  <!-- ACCESIBILIDAD -->
+  <section class="wrap" id="accesibilidad">
+    <h2>Durango para todos: accesibilidad verificada</h2>
+    <p>Para 5–8 lugares del piloto, revisaremos en el lugar (o por llamada y fotos oficiales) 12 puntos: rampa, escalones en la entrada, ancho de puerta, baño accesible, aparcamiento cercano y para personas con movilidad reducida, asientos para descansar, suelo regular, señalización, personal de apoyo, pendiente fuerte y ruta alternativa accesible. Cada revisión dirá <strong>cómo</strong> se verificó y <strong>cuándo</strong>.</p>
+    <p>Si un lugar no tiene su revisión hecha, lo decimos: nunca marcamos
+    un lugar como "accesible" sin haberlo revisado. Pregunta en el chat:
+    "¿qué lugares tienen rampa?" y te decimos solo lo verificado, con su
+    veredicto: sí, con ayuda, no, o pendiente de verificación.</p>
+    <p id="accesibilidad-estado" class="hueco">Revisión de accesibilidad: pendiente — las fichas con su revisión aparecerán aquí cuando la curaduría las entregue.</p>
+  </section>
+
+  <!-- SOS -->
+  <section class="wrap sos" id="sos">
+    <h2>¿Necesitas ayuda ahora? — SOS</h2>
+    <p><strong>Esto no sustituye al 911. Si hay peligro inmediato, llama al
+    911 ahora.</strong></p>
+    <p>Robo, salud, pasaporte perdido, transporte o clima: el botón SOS te da el paso a paso en orden y te ofrece derivarte a una persona cuando haya alguien de guardia. Aquí solo los números verificados:</p>
+    <ul class="sos-numeros">
+      <li><a href="tel:911"><strong>911</strong> — Emergencias</a>: policía, ambulancia, bomberos y Protección Civil.</li>
+      <li><a href="tel:078"><strong>078</strong> — Ángeles Verdes</a>: asistencia turística en carretera.</li>
+    </ul>
+    <p class="hueco">Directorio local (hospitales, farmacias de Durango):
+    pendiente de verificación — se publicará solo con fuente oficial.</p>
+    <p><a class="btn btn-sos" href="#chat" id="sos-chat">Pedir ayuda por el chat</a></p>
+  </section>
+
+  <!-- PRE-RESERVA -->
+  <section class="wrap" id="reserva">
+    <h2>Pre-reserva con prestadores locales</h2>
+    <p>Cuando el catálogo esté listo, elegirás una experiencia, fecha y personas; el prestador te confirmará y el anticipo se acordará con él. Sin intermediarios del 20–30%: el dinero va al prestador local.</p>
+    <p class="hueco">Catálogo de experiencias: pendiente — las experiencias
+    aparecerán aquí cuando los prestadores confirmen precio, cupo y
+    horarios. El proveedor de pago (Mercado Pago o Stripe) está pendiente
+    de decidir; mientras tanto, la pre-reserva es con confirmación humana
+    y nunca se finge un pago.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Durango Verifica y Reserva — proyecto piloto de <strong>NueveSiete ConsultorIA</strong> para
+    The AI for Tourism Awards 2027 (SEGITTUR / FITUR). Nombre de trabajo; puede cambiar.</p>
+    <p>Contacto: <a href="mailto:contacto@nuevesiete.com">contacto@nuevesiete.com</a></p>
+    <p class="aviso">Los datos prácticos (horarios, precios, teléfonos) solo se publican
+    con fuente y fecha de verificación. Lo no verificado se marca como tal.</p>
+    <p class="aviso">Estado del piloto: Piloto en construcción (nov 2026): el chat web está en construcción (backend pendiente de conectar); WhatsApp está en suspenso (sin número asignado), la foto se activa en los próximos días y la entrada por voz está pendiente de decidir.</p>
+    <p class="aviso">Voces sintetizadas con ElevenLabs — <a href="https://elevenlabs.io" target="_blank" rel="noopener">elevenlabs.io</a></p>
+  </div>
+</footer>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
